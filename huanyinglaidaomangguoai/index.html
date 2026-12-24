@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果ai官网_芒果AI智能创作平台_芒果ai网页版入口</title>
+<meta name="description" content="芒果ai官网是芒果AI智能创作平台的正式入口，提供文案生成、图像设计、视频脚本与智能问答等工具，支持网页版与移动端，助你高效完成创意与办公任务。">
+<meta name="keywords" content="芒果ai官网,芒果AI,芒果ai网页版,AI智能创作平台">
+<link rel="canonical" href="https://www.mangguoai.example/">
+<style>
+:root{
+  --brand:#f2892b;
+  --brand-dark:#c96a15;
+  --brand-deep:#1f2a44;
+  --accent:#2f7d6b;
+  --ink:#22304a;
+  --muted:#5b6surrogate;
+  --muted:#5b6a85;
+  --line:#e3e8f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,42,68,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffb26b;outline-offset:2px;}
+
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.8rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#ffd8a8,#f2892b 60%,#c96a15);
+  display:inline-block;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;margin:0;padding:0;display:flex;gap:1.4rem;flex-wrap:wrap;
+}
+.main-nav a{
+  font-weight:600;font-size:.95rem;padding:.3rem 0;color:var(--ink);
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover{color:var(--brand-dark);border-color:var(--brand);}
+
+.hero{
+  background:linear-gradient(135deg,#fff4e6 0%,#eef4ff 55%,#e9f7f3 100%);
+  padding:4rem 1.2rem 3.5rem;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand-dark);}
+.hero p{color:var(--muted);font-size:1.05rem;margin:0 0 1.6rem;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.8rem 1.6rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-size:.98rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(242,137,43,.35);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand);}
+.btn-ghost:hover{background:#fff4e6;transform:translateY(-2px);}
+.hero-figure position{position:relative;}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+
+.section{max-width:1200px;margin:0 auto;padding:3.6rem 1.2rem;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem;}
+.section-head p{color:var(--muted);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);background:#e6f4f0;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(31,42,68,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ffd3a6;}
+.card h3{margin:.6rem 0 .5rem;font-size:1.1rem;}
+.card p{margin:0;color:var(--muted);font-size:.95rem;}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:#fff4e6;color:var(--brand-dark);font-size:1.2rem;font-weight:800;
+}
+
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;color:var(--muted);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:#ffc38a;color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep);}
+
+.scene-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.scene-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.scene-item h3{margin:0;font-size:1rem;}
+.scene-item p{margin:.3rem 0 0;color:var(--muted);font-size:.9rem;}
+.scene-meta{display:flex;align-items:center;gap:.7rem;font-size:.85rem;color:var(--muted);}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .85rem;
+  cursor:pointer;font-size:.85rem;color:var(--muted);transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:#ffc38a;color:var(--brand-dark);}
+.like-btn[data-active="true"]{background:#ffe9d6;color:var(--brand-dark);border-color:var(--brand);}
+.fav-btn[data-active="true"]{background:#e6f4f0;color:var(--accent);border-color:var(--accent);}
+
+.steps{counter-reset:step;}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.2rem;
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;
+  box-shadow:0 6px 14px rgba(242,137,43,.35);
+}
+.step h3{margin:.9rem 0 .4rem;font-size:1.05rem;}
+.step p{margin:0;color:var(--muted);font-size:.92rem;}
+
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-weight:700;font-size:1rem;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand-dark);font-weight:800;flex:0 0 auto;}
+.faq-item[open] .faq-q::after{content:"－";}
+.faq-item[open] .faq-q{border-bottom:1px solid var(--line);}
+.faq-a{padding:1rem 1.2rem;color:var(--muted);font-size:.94rem;}
+
+.news-band{
+  background:linear-gradient(120deg,var(--brand-deep),#2c3d63 70%);
+  color:#eaf0fb;
+}
+.news-band .section{padding:3.6rem 1.2rem;}
+.news-band .section-head p{color:#b9c6de;}
+.news-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.3rem;transition:background .2s,transform .2s;
+}
+.news-card:hover{background:rgba(255,255,255,.14);transform:translateY(-4px);}
+.news-card h3{font-size:1.05rem;margin:.4rem 0 .5rem;color:#fff;}
+.news-card p{font-size:.9rem;color:#c6d2e6;margin:0;}
+.news-card time{font-size:.8rem;color:#ffb26b;letter-spacing:.5px;}
+
+.site-footer{background:#141d31;color:#9fadc7;padding:2.6rem 1.2rem 1.6rem;font-size:.9rem;}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a:hover{color:#ffb26b;}
+.copyright{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#7d8ba6;text-align:center;
+}
+
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(242,137,43,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px);}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;width:100%;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;margin-top:.8rem;}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .header-inner{flex-wrap:wrap;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;}
+  .hero{padding:2.6rem 1rem 2.2rem;}
+  .section{padding:2.6rem 1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="芒果ai官网 首页">
+      <span class="mark" aria-hidden="true"></span>芒果ai官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#platform">平台能力</a></li>
+        <li><a href="#scenes">创作场景</a></li>
+        <li><a href="#flow">使用流程</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">芒果AI 智能创作平台</span>
+        <h1>欢迎来到<span>芒果ai官网</span>，把创意交给智能助手</h1>
+        <p>芒果ai官网是芒果AI智能创作平台的正式入口，围绕文案撰写、图像设计、视频脚本与智能问答等高频场景，提供开箱即用的网页版工具。无需复杂配置，打开浏览器即可开始创作，让灵感从草稿到成稿的每一步都更轻松。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#platform">了解平台能力</a>
+          <a class="btn btn-ghost" href="#flow">查看使用流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="团队在芒果ai官网网页版中使用AI工具进行内容创作与协作" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="platform">
+    <div class="section-head">
+      <span class="eyebrow">平台能力</span>
+      <h2>芒果AI 能帮你做什么</h2>
+      <p>从一句话需求到完整方案，芒果AI 把常用的内容生产环节串成一条顺畅的工作流，覆盖写作、视觉与沟通三类任务。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">文</div>
+        <h3>智能文案撰写</h3>
+        <p>输入主题与目标人群，即可生成标题、卖点、正文与摘要，支持多轮润色与语气调整，适合公众号、活动页与商品详情。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">图</div>
+        <h3>图像创意设计</h3>
+        <p>根据文字描述生成配图与封面草图，提供版式建议与配色参考，帮助团队在没有设计师时快速完成视觉初稿。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">影</div>
+        <h3>视频脚本策划</h3>
+        <p>拆解分镜、口播与字幕节奏，输出可执行脚本清单，适用于短视频、产品介绍与直播预热内容。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">问</div>
+        <h3>智能问答助手</h3>
+        <p>针对业务知识、行业术语与资料整理提供即时答复，支持连续追问，让新手也能快速上手专业问题。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">译</div>
+        <h3>多语表达转换</h3>
+        <p>把中文内容转换为自然流畅的英文与常见小语种表达，同时保留品牌语气，便于对外沟通与素材复用。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">协</div>
+        <h3>团队协作空间</h3>
+        <p>项目、素材与历史记录集中管理，成员之间可以共享模板与修改意见，减少反复传文件带来的时间损耗。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="scenes">
+    <div class="section-head">
+      <span class="eyebrow">创作场景</span>
+      <h2>选择你的场景，直接开始创作</h2>
+      <p>点击标签筛选，查看芒果AI 在不同工作场景中的使用方式；也可以给喜欢的内容点赞或收藏，方便下次回来继续。</p>
+    </div>
+    <div class="filters" role="group" aria-label="场景筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="brand" aria-pressed="false">品牌营销</button>
+      <button class="chip" data-filter="office" aria-pressed="false">办公效率</button>
+      <button class="chip" data-filter="edu" aria-pressed="false">教学培训</button>
+    </div>
+    <ul class="scene-list" id="sceneList">
+      <li class="scene-item" data-cat="brand">
+        <div>
+          <h3>新品上市文案组</h3>
+          <p>一次生成主标题、三条卖点与朋友圈短句，保持语气统一。</p>
+        </div>
+        <div class="scene-meta">
+          <span>品牌营销</span>
+          <button class="like-btn" data-count="128">赞 128</button>
+          <button class="fav-btn">收藏</button>
+        </div>
+      </li>
+      <li class="scene-item" data-cat="office">
+        <div>
+          <h3>周报与会议纪要</h3>
+          <p>把零散记录整理成结构化条目，自动提炼待办事项与负责人。</p>
+        </div>
+        <div class="scene-meta">
+          <span>办公效率</span>
+          <button class="like-btn" data-count="96">赞 96</button>
+          <button class="fav-btn">收藏</button>
+        </div>
+      </li>
+      <li class="scene-item" data-cat="edu">
+        <div>
+          <h3>课程讲义与习题</h3>
+          <p>根据知识点生成讲解框架与练习题，帮助老师快速准备课堂材料。</p>
+        </div>
+        <div class="scene-meta">
+          <span>教学培训</span>
+          <button class="like-btn" data-count="74">赞 74</button>
+          <button class="fav-btn">收藏</button>
+        </div>
+      </li>
+      <li class="scene-item" data-cat="brand">
+        <div>
+          <h3>短视频口播脚本</h3>
+          <p>拆分为开头钩子、内容中段与结尾引导，标注时长与画面提示。</p>
+        </div>
+        <div class="scene-meta">
+          <span>品牌营销</span>
+          <button class="like-btn" data-count="152">赞 152</button>
+          <button class="fav-btn">收藏</button>
+        </div>
+      </li>
+      <li class="scene-item" data-cat="office">
+        <div>
+          <h3>对外邮件与通知</h3>
+          <p>输入核心信息即可生成礼貌得体的正式邮件，支持礼貌度调节。</p>
+        </div>
+        <div class="scene-meta">
+          <span>办公效率</span>
+          <button class="like-btn" data-count="63">赞 63</button>
+          <button class="fav-btn">收藏</button>
+        </div>
+      </li>
+      <li class="scene-item" data-cat="edu">
+        <div>
+          <h3>知识卡片整理</h3>
+          <p>把长文压缩成要点卡片，便于复习与知识库长期维护。</p>
+        </div>
+        <div class="scene-meta">
+          <span>教学培训</span>
+          <button class="like-btn" data-count="58">赞 58</button>
+          <button class="fav-btn">收藏</button>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" id="flow">
+    <div class="section-head">
+      <span class="eyebrow">使用流程</span>
+      <h2>四步完成一次创作</h2>
+      <p>芒果ai网页版把操作压缩到最少的点击次数，新手也能在几分钟内得到可用的初稿。</p>
+    </div>
+    <div class="grid grid-2 steps">
+      <article class="step">
+        <h3>描述你的需求</h3>
+        <p>用自然语言说明主题、受众与风格，越具体的结果越贴近预期，也可以直接选择现成模板。</p>
+      </article>
+      <article class="step">
+        <h3>选择任务类型</h3>
+        <p>在文案、图像、脚本、问答之间切换，系统会自动匹配对应的输出结构与字段。</p>
+      </article>
+      <article class="step">
+        <h3>审阅并微调</h3>
+        <p>对生成结果进行替换、扩写或缩短，支持保留历史版本，便于比较不同方案的表达效果。</p>
+      </article>
+      <article class="step">
+        <h3>导出与共享</h3>
+        <p>一键导出文本或图片，或生成链接分享给同事，协作意见可以直接记录在项目里。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="news-band" id="news">
+    <div class="section">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>芒果AI 近期动态</h2>
+        <p>平台能力的持续更新，以及来自真实使用场景的实践分享。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="news-card">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>芒果ai官网新版工作台上线</h3>
+          <p>新的任务面板把最近项目与常用模板放在首屏，减少切换步骤，长文档生成速度也有明显提升。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-12-10">2026-12-10</time>
+          <h3>图像设计模块新增版式建议</h3>
+          <p>输入文字描述后，系统会同时给出封面比例与配色方案，方便快速判断哪种风格更贴合品牌。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-29">2026-11-29</time>
+          <h3>教育行业模板库扩容</h3>
+          <p>新增课程讲义、练习设计与知识点卡片模板，教师可以在芒果ai网页版中直接调用并修改。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>团队协作空间支持评论</h3>
+          <p>成员可在同一项目内留下修改意见，版本记录自动保留，减少反复发送文件的沟通成本。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>智能问答接入业务知识库</h3>
+          <p>上传资料后即可针对内部术语与流程提问，回答会附带来源段落，便于核对。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-12">2026-10-12</time>
+          <h3>移动端体验优化完成</h3>
+          <p>手机浏览器下的操作区重新排布，输入与导出流程更清晰，外出时也能处理紧急文案任务。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于芒果ai官网，你可能想了解</h2>
+      <p>以下问题整理自使用者的高频提问，点击标题即可展开查看说明。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary class="faq-q">芒果ai官网需要安装软件吗？</summary>
+        <div class="faq-a">不需要。芒果ai官网提供网页版入口，使用主流浏览器打开即可，无需下载安装额外程序，手机与电脑均可访问。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">新手不太懂提示词，能直接用吗？</summary>
+        <div class="faq-a">可以。平台内置了文案、图像、脚本与问答等模板，只需要按引导填写主题和受众，系统会补全表达结构。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">生成的内容可以修改和导出吗？</summary>
+        <div class="faq-a">支持。结果会保留在项目中，你可以逐句调整、改变语气或缩短篇幅，完成后导出文本或图片。</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">团队多人使用时如何管理素材？</summary>
+        <div class="faq-a">协作空间支持共享模板与项目记录，成员可以查看修改意见，避免同一份内容被反复覆盖。</div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>芒果ai官网</h4>
+      <p>芒果AI 智能创作平台的正式入口，围绕文案、图像、脚本与问答等场景，提供稳定可用的网页版创作工具。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#platform">平台能力</a></li>
+        <li><a href="#scenes">创作场景</a></li>
+        <li><a href="#flow">使用流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与支持</h4>
+      <ul>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#top">返回顶部</a></li>
+        <li>工作时间：周一至周日 9:00-21:00</li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 芒果ai官网 · 芒果AI智能创作平台 · 本站内容仅用于展示平台功能与服务说明</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 场景标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.scene-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var filter = chip.getAttribute('data-filter');
+      items.forEach(function(item){
+        var show = filter === 'all' || item.getAttribute('data-cat') === filter;
+        item.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // 点赞与收藏状态
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'),10);
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('data-active') === 'true';
+      btn.setAttribute('data-active', active ? 'false' : 'true');
+      btn.textContent = (active ? '赞 ' : '已赞 ') + (active ? base : base + 1);
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('data-active') === 'true';
+      btn.setAttribute('data-active', active ? 'false' : 'true');
+      btn.textContent = active ? '收藏' : '已收藏';
+      showToast(active ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  // Toast 提示
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "芒果ai官网",
+      "url": "https://www.mangguoai.example/",
+      "description": "芒果ai官网是芒果AI智能创作平台的正式入口，提供文案生成、图像设计、视频脚本与智能问答等工具。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "芒果AI智能创作平台",
+      "url": "https://www.mangguoai.example/",
+      "brand": "芒果ai官网",
+      "areaServed": "CN",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": "zh-CN"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
