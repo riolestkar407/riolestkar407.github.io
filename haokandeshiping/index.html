@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好看的视屏_高清在线播放_视屏美学精选</title>
+<meta name="description" content="好看的视屏聚合站，精选高清在线播放内容，涵盖视屏美学、影像解析与播放指南，呈现舒适耐看的屏幕画面体验。">
+<meta name="keywords" content="好看的视屏,高清在线播放,视屏美学,影像解析">
+<meta name="theme-color" content="#1d4e5f">
+<meta property="og:title" content="好看的视屏_高清在线播放_视屏美学精选">
+<meta property="og:description" content="精选高清在线播放内容，涵盖视屏美学、影像解析与播放指南。">
+<meta property="og:type" content="website">
+<link rel="preload" as="image" href="https://picsum.photos/id/1043/1200/700">
+<style>
+:root{
+  --c1:#1d4e5f;
+  --c2:#2a7d8c;
+  --c3:#8ecdbb;
+  --c4:#e8b04b;
+  --ink:#16232a;
+  --ink2:#3c4d55;
+  --line:#d5e2e6;
+  --bg:#f2f7f8;
+  --bg2:#ffffff;
+  --gutter:clamp(1rem,4vw,3.5rem);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--c4);outline-offset:2px}
+.wrap{width:min(1180px,100% - var(--gutter)*2);margin-inline:auto}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--c1);color:#e9f4f6;font-size:.82rem;
+  padding:.35rem var(--gutter);display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:center;
+}
+.topbar span{white-space:nowrap}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(9px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--c1);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72em;height:.72em;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--c4),var(--c2) 70%);
+  box-shadow:0 0 0 3px rgba(42,125,140,.18);
+}
+.logo:hover{text-decoration:none}
+.navtoggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;color:var(--c1);font-size:1.2rem;line-height:1;
+}
+nav.menu ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.menu a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink2);
+  font-weight:600;font-size:.94rem;transition:background .22s,color .22s;
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:#e2f0f3;color:var(--c1);text-decoration:none}
+nav.menu a.active{background:var(--c1);color:#fff}
+.hero-search{display:flex;gap:.4rem;align-items:center}
+.hero-search input{
+  border:1px solid var(--line);background:var(--bg2);border-radius:999px;
+  padding:.5rem .95rem;font:inherit;font-size:.9rem;width:clamp(9rem,20vw,15rem);
+  color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.hero-search input::placeholder{color:#91a4ab}
+.hero-search input:focus{border-color:var(--c2);box-shadow:0 0 0 3px rgba(42,125,140,.15);outline:none}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#12333d 0%,#1d4e5f 42%,#2a7d8c 100%);
+  color:#f2fafa;
+  padding:clamp(2.6rem,7vw,5.5rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 80% at 88% 12%,rgba(141,205,187,.28),transparent 62%),
+             radial-gradient(48% 60% at 6% 96%,rgba(232,176,75,.22),transparent 60%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .tagline{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.28rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.14rem);color:#d3e9ee;max-width:38ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--c4);color:#2a1d02}
+.btn-primary:hover{background:#f4c364;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,176,75,.32);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf6f8;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:#fff}
+.hero-stats div span{font-size:.82rem;color:#a8ccd5}
+.hero-media{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 26px 60px rgba(5,24,31,.5);
+  aspect-ratio:16/10;background:#0f2a33;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4.6rem) 0;scroll-margin-top:80px}
+.sec-head{max-width:66ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .eyebrow{
+  color:var(--c2);font-weight:800;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.sec-head h2{color:var(--c1)}
+.sec-head p{color:var(--ink2);margin-bottom:0}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--bg2);color:var(--ink2);
+  border-radius:999px;padding:.42rem 1.05rem;font:inherit;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--c2);color:var(--c1)}
+.chip[aria-pressed="true"]{background:var(--c1);border-color:var(--c1);color:#fff}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(29,78,95,.14);border-color:var(--c3)}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dfeaed}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body .meta{font-size:.78rem;color:var(--c2);font-weight:700;letter-spacing:.06em}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink)}
+.card-body p{margin:0;color:var(--ink2);font-size:.92rem}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35em;background:#eef6f8;border:1px solid transparent;
+  border-radius:999px;padding:.32rem .78rem;font:inherit;font-size:.83rem;color:var(--c1);
+  cursor:pointer;font-weight:700;transition:all .2s;
+}
+.icon-btn:hover{background:#dcecf0;border-color:var(--c3)}
+.icon-btn.on{background:var(--c4);color:#33220a;border-color:var(--c4)}
+.icon-btn.liked{background:#e0555f;color:#fff}
+.noresult{
+  display:none;padding:2rem;text-align:center;color:var(--ink2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--bg2);
+}
+.noresult.show{display:block}
+
+/* 美学解析 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split .figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 32px rgba(29,78,95,.12)}
+.points{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.points li{
+  position:relative;padding-left:1.9rem;color:var(--ink2);
+}
+.points li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--c2),var(--c3));
+}
+.points li strong{color:var(--c1)}
+
+/* 数据/规格表 */
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem}
+.spec{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;text-align:center;
+}
+.alt .spec{background:var(--bg2)}
+.spec strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--c2)}
+.spec span{font-size:.85rem;color:var(--ink2)}
+
+/* 时间线/资讯 */
+.timeline{display:grid;gap:1.1rem;margin-top:1.6rem}
+.tl-item{
+  background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--c2);
+  border-radius:10px;padding:1rem 1.2rem;
+}
+.alt .tl-item{background:var(--bg)}
+.tl-item .date{font-size:.8rem;font-weight:800;color:var(--c4);letter-spacing:.06em}
+.tl-item h3{margin:.2rem 0 .35rem;font-size:1.02rem}
+.tl-item p{margin:0;font-size:.93rem;color:var(--ink2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;margin-top:1.4rem}
+details{
+  background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:.15rem .2rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--c3);box-shadow:0 8px 20px rgba(29,78,95,.07)}
+summary{
+  cursor:pointer;padding:.85rem 1.1rem;font-weight:700;color:var(--c1);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.25rem;color:var(--c2);transition:transform .25s}
+details[open] summary::after{content:"−"}
+details .ans{padding:0 1.1rem 1rem;color:var(--ink2);font-size:.94rem}
+
+/* 订阅/投稿 */
+.cta{
+  background:linear-gradient(135deg,#1d4e5f,#2a7d8c);
+  color:#f0fafb;border-radius:20px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#cfe8ed;margin-bottom:0}
+.cta form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta input[type="email"]{
+  flex:1;min-width:11rem;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);
+  border-radius:999px;padding:.72rem 1.1rem;color:#fff;font:inherit;font-size:.94rem;
+}
+.cta input[type="email"]::placeholder{color:#bcd8de}
+.cta input[type="email"]:focus{outline:none;border-color:var(--c4);background:rgba(255,255,255,.2)}
+.msg{font-size:.85rem;color:#ffd98a;min-height:1.4em;margin-top:.4rem}
+
+/* 页脚 */
+footer.site{background:#123039;color:#b9d3da;padding:clamp(2rem,5vw,3rem) 0 1.2rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site a{color:#b9d3da}
+footer.site a:hover{color:var(--c3)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between;font-size:.82rem;color:#8fb0b9;
+}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:clamp(.8rem,3vw,2rem);bottom:clamp(.8rem,3vw,2rem);
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--c1);color:#fff;font-size:1.15rem;line-height:1;
+  box-shadow:0 8px 20px rgba(18,48,57,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.totop:hover{background:var(--c2)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16232a;color:#eaf6f8;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:all .3s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .specs{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .navtoggle{display:block}
+  .navbar{flex-wrap:wrap}
+  nav.menu{
+    flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.menu.open{max-height:30rem}
+  nav.menu ul{flex-direction:column;gap:.15rem;padding:.5rem 0}
+  nav.menu a{padding:.6rem .9rem;border-radius:10px}
+  .hero-search{order:3;flex-basis:100%;margin-top:.4rem}
+  .hero-search input{width:100%}
+  .grid-3{grid-template-columns:1fr}
+  .specs{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar" aria-hidden="true">
+  <span>精选视屏美学 · 每日更新</span>
+  <span>高清沉浸式观看体验</span>
+  <span>2026 年 12 月 24 日</span>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top">好看的视屏</a>
+    <button class="navtoggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu" aria-label="展开导航菜单">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">精选推荐</a></li>
+        <li><a href="#aesthetics">视屏美学</a></li>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="hero-search">
+      <input type="search" id="searchInput" placeholder="搜索视屏主题…" aria-label="搜索视屏主题">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tagline">Screen Aesthetics</span>
+        <h1>好看的视屏，是一场关于光的耐心</h1>
+        <p class="lead">我们把真正耐看的画面挑选出来：构图克制、色彩干净、节奏可信。好看的视屏不止于清晰，更在于每一帧都值得停留。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选视屏</a>
+          <a class="btn btn-ghost" href="#aesthetics">了解视屏美学</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>已收录视屏</span></div>
+          <div><strong>4K</strong><span>最高画质规格</span></div>
+          <div><strong>96%</strong><span>观众完播率</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/id/1043/1200/700" alt="一台正在播放高清视屏的屏幕，画面呈现冷暖交织的城市夜景" width="1200" height="700" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated</span>
+        <h2>精选好看的视屏</h2>
+        <p>按题材浏览，用标签快速筛选。每一部好看的视屏都标注了画质与时长，方便你在任何设备上从容观看。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按题材筛选视屏">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市光影</button>
+        <button class="chip" data-filter="nature" aria-pressed="false">自然风物</button>
+        <button class="chip" data-filter="portrait" aria-pressed="false">人物纪实</button>
+        <button class="chip" data-filter="design" aria-pressed="false">设计细节</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="city" data-title="城市光影 夜色 视屏">
+          <div class="thumb"><img src="https://picsum.photos/id/1011/800/450" alt="黄昏时分城市街道上的路灯与行人剪影高清视屏画面" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">城市光影 · 4K</span>
+            <h3>暮色里的三分钟</h3>
+            <p>用固定机位记录一条街从蓝调时刻进入夜色的完整过程，慢下来才看得见的层次。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false">♥ <span class="num">342</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-title="自然风物 山林 视屏">
+          <div class="thumb"><img src="https://picsum.photos/id/1015/800/450" alt="清晨山谷薄雾笼罩针叶林的自然风物高清视屏画面" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">自然风物 · 2K</span>
+            <h3>山雾散去的九十分钟</h3>
+            <p>延时与实拍交错呈现，光线从山脊缓缓下移，整片林子像被重新点亮一次。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false">♥ <span class="num">517</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait" data-title="人物纪实 手作 视屏">
+          <div class="thumb"><img src="https://picsum.photos/id/1027/800/450" alt="手工艺人在工作台前专注打磨器物的纪实视屏画面" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">人物纪实 · 4K</span>
+            <h3>一双做了四十年的手</h3>
+            <p>镜头不打光、不配乐，只保留工具与木料接触的声音，属于好看的视屏的另一种定义。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false">♥ <span class="num">689</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design" data-title="设计细节 字体 视屏">
+          <div class="thumb"><img src="https://picsum.photos/id/1050/800/450" alt="极简空间里光线沿墙面移动的设计细节视屏画面" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">设计细节 · 2K</span>
+            <h3>当光影成为第二面墙</h3>
+            <p>跟随一束自然光在室内走过六小时，观察材质、对比与留白如何被画面重新组织。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false">♥ <span class="num">274</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-title="城市光影 地铁 视屏">
+          <div class="thumb"><img src="https://picsum.photos/id/1052/800/450" alt="地铁站台列车进站时灯光明暗变化的高清视屏画面" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">城市光影 · 4K</span>
+            <h3>站台上的十九次停靠</h3>
+            <p>把同一机位的十九段素材剪成一支短视屏，末班车的空静感成为全片落点。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false">♥ <span class="num">431</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-title="自然风物 海面 视屏">
+          <div class="thumb"><img src="https://picsum.photos/id/1055/800/450" alt="海面日出时浪花与远岸轮廓构成的自然风物视屏画面" width="800" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <span class="meta">自然风物 · 4K</span>
+            <h3>潮水上涨的十二分钟</h3>
+            <p>三脚架不动的长镜头，浪线一次次上移，把时间的刻度写在画面上，耐看得非常。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false">♥ <span class="num">802</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="noresult" id="noResult">没有找到匹配的视屏，换一个关键词试试，比如「城市」「山雾」「手作」。</p>
+    </div>
+  </section>
+
+  <section id="aesthetics" class="alt">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="eyebrow">Craft</span>
+            <h2>什么样的视屏才算好看</h2>
+            <p>好看从不是滤镜堆出来的。我们把判断标准拆成可执行的四条，让挑选视屏这件事变成一门可以复用的方法。</p>
+          </div>
+          <ul class="points">
+            <li><strong>构图有呼吸：</strong>主体不挤满画面，留白承担叙事，视线移动时画面始终稳定。</li>
+            <li><strong>色彩有主张：</strong>同一支视屏内的色调不打架，冷暖对比服务于情绪，而不是为了显眼。</li>
+            <li><strong>节奏可信：</strong>剪辑点落在动作与呼吸之间，让观看者忘记被剪过。</li>
+            <li><strong>声音有分寸：</strong>环境声先于配乐出现，能听见空间，画面才真正立体。</li>
+          </ul>
+        </div>
+        <div class="figure">
+          <img src="https://picsum.photos/id/1067/900/650" alt="剪辑工作台显示器上放着未完成的视屏时间线与调色面板" width="900" height="650" loading="lazy">
+        </div>
+      </div>
+
+      <div class="specs">
+        <div class="spec"><strong>24fps</strong><span>电影感帧率</span></div>
+        <div class="spec"><strong>709</strong><span>标准色域覆盖</span></div>
+        <div class="spec"><strong>≤ 8</strong><span>单支视屏色调数</span></div>
+        <div class="spec"><strong>1.78:1</strong><span>常用画幅比例</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2>影像资讯与视屏短评</h2>
+        <p>关于播放技术、画面潮流与近期值得一看的视屏，我们用短评的方式记录。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="date">2026 / 12 / 22</span>
+          <h3>HDR 视屏在小屏上的取舍</h3>
+          <p>亮度提升带动了细节，但过大的动态范围会让暗部失去质感。近期多支好看的视屏在调色时主动压缩高光，反而更适合手机观看。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026 / 12 / 18</span>
+          <h3>竖屏视屏的构图正在重新定义</h3>
+          <p>当画面从横向转为纵向，主体位置必须上移，前景遮挡变得更有意义。竖屏不是横屏的裁剪，它需要一套独立的视觉语法。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026 / 12 / 11</span>
+          <h3>为什么“慢镜头”越来越多</h3>
+          <p>升格拍摄成本下降后，慢镜头从强调手段变成默认选项。真正的好看并不依赖慢，而是依赖镜头是否等待到了正确的瞬间。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026 / 12 / 05</span>
+          <h3>环境声复兴：安静成了稀缺资源</h3>
+          <p>越来越多创作者在视屏中保留原始环境音，减少音乐铺陈。耳机里能听见风、脚步与远处的车流，这种真实感正在成为新的审美入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于观看与内容的常见问题</h2>
+        <p>点击问题即可展开答案，涉及画质、设备与内容来源的说明都集中在这里。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>好看的视屏一般支持哪些画质档位？</summary>
+          <div class="ans">站内视屏提供流畅、标准、高清与 4K 四档，播放器会根据当前网络与屏幕分辨率自动建议档位，也可以手动锁定，避免频繁切换带来的观感中断。</div>
+        </details>
+        <details>
+          <summary>在手机上观看会比较耗流量吗？</summary>
+          <div class="ans">默认使用标准档位，移动网络下建议开启省流模式。4K 视屏文件体积较大，推荐在 Wi-Fi 环境或已缓存后观看，画面细节差异在小屏上并不总是明显。</div>
+        </details>
+        <details>
+          <summary>视屏里的内容是如何挑选出来的？</summary>
+          <div class="ans">我们按构图、色彩、节奏与声音四个维度打分，只有四项都达到基准的片段才会进入精选。评分过程不参考热度数据，只看画面本身是否耐看。</div>
+        </details>
+        <details>
+          <summary>为什么有些视屏看起来“更慢”？</summary>
+          <div class="ans">多数是采用了 50fps 升格拍摄后回到 24fps 播放，时间被拉长到接近一半。慢是手段，用来呈现肉眼来不及捕捉的细节，而不是为了拖长时长。</div>
+        </details>
+        <details>
+          <summary>可以把自己拍的视屏投稿吗？</summary>
+          <div class="ans">可以。请在页底的加入入口提交作品链接与简介，我们会在一周内给出画面与节奏方面的反馈，通过评审的作品会进入精选列表。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅每周视屏清单</h2>
+          <p>每周四晚发送一次，只包含三支经过筛选的视屏与一段短评，不做任何推销。你也可以直接在页面顶部搜索已入库的内容。</p>
+          <div class="msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>好看的视屏</h3>
+        <p style="margin-bottom:.6rem">一个以画面质感为核心的内容站点，专注于筛选耐看的高清视屏，提供播放、画质与影像技法方面的实用说明。</p>
+        <button class="icon-btn" id="copyLink" style="background:rgba(255,255,255,.1);color:#e6f4f7">⧉ 复制本页链接</button>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#picks">精选推荐</a></li>
+          <li><a href="#aesthetics">视屏美学</a></li>
+          <li><a href="#news">影像资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材</h3>
+        <ul>
+          <li><a href="#picks" data-jump="city">城市光影</a></li>
+          <li><a href="#picks" data-jump="nature">自然风物</a></li>
+          <li><a href="#picks" data-jump="portrait">人物纪实</a></li>
+          <li><a href="#picks" data-jump="design">设计细节</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li>内容由编辑团队挑选</li>
+          <li>画质档位随网络自动调整</li>
+          <li>投稿入口位于页面下方</li>
+          <li>更新时间：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 好看的视屏 · 保留所有权利</span>
+      <span>高清在线播放 · 视屏美学精选</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"好看的视屏",
+      "alternateName":"好看的视屏_高清在线播放",
+      "url":"https://example.com/",
+      "description":"精选高清在线播放内容，涵盖视屏美学、影像解析与播放指南。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"好看的视屏",
+      "url":"https://example.com/",
+      "description":"以画面质感为核心的视屏内容站点，筛选耐看的高清视屏并解析影像技法。",
+      "foundingDate":"2026-12-24"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 导航选中态 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.menu a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title || '') + ' ' + card.textContent;
+      var qOk = !q || text.toLowerCase().indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 页脚题材跳转联动筛选 */
+  document.querySelectorAll('[data-jump]').forEach(function(link){
+    link.addEventListener('click', function(){
+      var cat = link.dataset.jump;
+      var target = document.querySelector('.chip[data-filter="'+cat+'"]');
+      if(target){ target.click(); }
+      setTimeout(applyFilter, 0);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var val = parseInt(num.textContent, 10);
+      num.textContent = liked ? val + 1 : val - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢喜欢这支视屏' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('formMsg');
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    msg.textContent = '订阅成功，下一期视屏清单将在周四送达。';
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
